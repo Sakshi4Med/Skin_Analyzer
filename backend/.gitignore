@@ -1,0 +1,27 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# Environment Variables (Sensitive)
+.env
+
+# Diagnostic/Test Scripts (Agent Generated)
+test_api.py
+debug_gemini.py
+list_models.py
+list_groq_models.py
+read_pdf.py
+
+# Databases
+*.db
+*.sqlite3
+
+# OS related
+.DS_Store
+Thumbs.db
